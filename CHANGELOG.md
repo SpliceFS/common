@@ -4,6 +4,10 @@ Every merge into `main` is a release with its own version. From 0.3.0 on this fi
 heading per version, newest first, written by the release bot from the pull request. The
 changes before that are in one list, below the newer versions.
 
+## [0.6.0] - 2027-01-01
+
+- New: a client can trust the servers of a cluster by the cluster's public key.
+
 ## [0.5.1] - 2027-01-01
 
 - The security policy says that version 0 is strictly for non-production use, and that all our

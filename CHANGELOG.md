@@ -4,6 +4,12 @@ Every merge into `main` is a release with its own version. From 0.3.0 on this fi
 heading per version, newest first, written by the release bot from the pull request. The
 changes before that are in one list, below the newer versions.
 
+## [0.5.1] - 2027-01-01
+
+- The security policy says that version 0 is strictly for non-production use, and that all our
+  software is used at your own risk and has no warranty.
+- The security policy no longer promises a time for an answer or a fix for version 0.
+
 ## [0.5.0] - 2026-11-21
 
 - New: the node list carries each node's id and public keys.
